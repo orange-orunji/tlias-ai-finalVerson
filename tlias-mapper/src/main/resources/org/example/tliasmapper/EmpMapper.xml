@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<!-- 这里必须写你 Mapper 接口的全类名 -->
+<mapper namespace="org.example.tliasmapper.EmpMapper">
+    <insert id="add" useGeneratedKeys="true" keyProperty="id">
+        insert into emp
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            username,
+            <if test="password != null and password != ''">password,</if>
+            <if test="name != null and name != ''">name,</if>
+            <if test="gender != null">gender,</if>
+            <if test="phone != null and phone != ''">phone,</if>
+            <if test="job != null">job,</if>
+            <if test="salary != null">salary,</if>
+            <if test="image != null and image != ''">image,</if>
+            <if test="entryDate != null">entry_date,</if>
+            <if test="deptId != null">dept_id,</if>
+            <if test="createTime != null">create_time,</if>
+            <if test="updateTime != null">update_time,</if>
+        </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            #{username},
+            <if test="password != null and password != ''">#{password},</if>
+            <if test="name != null and name != ''">#{name},</if>
+            <if test="gender != null">#{gender},</if>
+            <if test="phone != null and phone != ''">#{phone},</if>
+            <if test="job != null">#{job},</if>
+            <if test="salary != null">#{salary},</if>
+            <if test="image != null and image != ''">#{image},</if>
+            <if test="entryDate != null">#{entryDate},</if>
+            <if test="deptId != null">#{deptId},</if>
+            <if test="createTime != null">#{createTime},</if>
+            <if test="updateTime != null">#{updateTime},</if>
+        </trim>
+    </insert>
+    <update id="update">
+        update emp
+        <set>
+            <if test="username != null and username != ''">username = #{username},</if>
+            <if test="password != null and password != ''">password = #{password},</if>
+            <if test="name != null and name != ''">name = #{name},</if>
+            <if test="gender != null">gender = #{gender},</if>
+            <if test="phone != null and phone != ''">phone = #{phone},</if>
+            <if test="job != null">job = #{job},</if>
+            <if test="deptId != null and deptId != ''"> dept_id = #{deptId},</if>
+            <if test="salary != null">salary = #{salary},</if>
+            <if test="image != null and image != ''">image = #{image},</if>
+            <if test="createTime != null "> create_time = #{createTime},</if>
+            <if test="updateTime != null "> update_time = #{updateTime},</if>
+        </set>
+        where id = #{id}
+    </update>
+
+    <delete id="deleteById">
+        delete from emp where id in
+             <foreach collection="ids" item="id" separator="," open="(" close=")">
+                 #{id}
+             </foreach>
+    </delete>
+
+    <select id="list" resultType="org.example.tliaspojo.Emp">
+        select e.*,d.name as deptName from emp e
+        left join dept d on e.dept_id = d.id
+        <where>
+            <if test="name != null  and name != ''">
+                and e.name like '%${name}%'
+            </if>
+                 <if test="gender != null and gender != ''">
+                and e.gender = #{gender}
+            </if>
+            <if test="beginDate != null  and beginDate != ''">
+                and e.create_time >= #{beginDate}
+            </if>
+            <if test="endDate != null  and endDate != ''">
+                and e.create_time &lt;= #{endDate}
+            </if>
+        </where>
+        order by e.create_time desc
+    </select>
+
+    <resultMap id="EmpResultMap" type="org.example.tliaspojo.Emp">
+        <id property="id" column="id"/>
+        <result property="username" column="username"/>
+        <result property="password" column="password"/>
+        <result property="name" column="name"/>
+        <result property="gender" column="gender"/>
+        <result property="phone" column="phone"/>
+        <result property="job" column="job"/>
+        <result property="salary" column="salary"/>
+        <result property="image" column="image"/>
+        <result property="entryDate" column="entry_date"/>
+        <result property="deptId" column="dept_id"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateTime" column="update_time"/>
+        <result property="deptName" column="deptName"/>
+        <collection property="exprList" ofType="org.example.tliaspojo.EmpExpr">
+            <id property="id" column="expr_id"/>
+            <result property="empId" column="emp_id"/>
+            <result property="job" column="expr_job"/>
+            <result property="company" column="expr_company"/>
+            <result property="begin" column="expr_begin"/>
+            <result property="end" column="expr_end"/>
+        </collection>
+    </resultMap>
+
+    <select id="findAll" resultMap="EmpResultMap">
+        select
+            e.*,
+            d.name deptName,
+            ex.id as expr_id,
+            ex.emp_id,
+            ex.job as expr_job,
+            ex.company as expr_company,
+            ex.begin as expr_begin,
+            ex.end as expr_end
+        from emp e
+                 left join dept d on e.dept_id = d.id
+                 left join emp_expr ex on e.id = ex.emp_id
+        order by e.create_time desc;
+    </select>
+    <select id="getJobData" resultType="java.util.Map">
+        SELECT IFNULL(case job when 1 then '班主任'
+                               when 2 then '讲师'
+                               when 3 then '学工主管'
+                               when 4 then '教研主管'
+                               when 5 then '咨询师' end, '未知') as name, IFNULL(COUNT(*), 0) as value
+        FROM emp
+        GROUP BY job order by value
+    </select>
+
+</mapper>

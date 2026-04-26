@@ -1,0 +1,65 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="AutoCloseableResource" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="METHOD_MATCHER_CONFIG" value="java.util.Formatter,format,java.io.Writer,append,com.google.common.base.Preconditions,checkNotNull,org.hibernate.Session,close,java.io.PrintWriter,printf,java.io.PrintStream,printf,java.lang.foreign.Arena,ofAuto,java.lang.foreign.Arena,global,com.github.pagehelper.page.PageMethod,startPage" />
+    </inspection_tool>
+    <inspection_tool class="VulnerableLibrariesLocal" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="isIgnoringEnabled" value="true" />
+      <option name="ignoredModules">
+        <list>
+          <option value="tlias-ai-finalVerson" />
+          <option value="tlias-ai-finalVerson" />
+          <option value="tlias-service" />
+          <option value="tlias-service" />
+          <option value="tlias-ai-finalVerson" />
+          <option value="tlias-mapper" />
+          <option value="tlias-mapper" />
+          <option value="tlias-controller" />
+          <option value="tlias-controller" />
+          <option value="tlias-controller" />
+          <option value="tlias-controller" />
+          <option value="tlias-service" />
+          <option value="tlias-service" />
+          <option value="tlias-service" />
+        </list>
+      </option>
+      <option name="ignoredPackages">
+        <list>
+          <option value="org.apache.tomcat.embed:tomcat-embed-core:10.1.53" />
+          <option value="org.springframework:spring-web:6.2.17" />
+          <option value="org.apache.tomcat.embed:tomcat-embed-core:10.1.53" />
+          <option value="org.springframework:spring-web:6.2.17" />
+          <option value="org.springframework:spring-webmvc:6.2.17" />
+          <option value="com.mysql:mysql-connector-j:8.0.33" />
+          <option value="com.google.protobuf:protobuf-java:3.21.9" />
+          <option value="com.mysql:mysql-connector-j:8.0.33" />
+          <option value="org.apache.tomcat.embed:tomcat-embed-core:10.1.53" />
+          <option value="com.google.protobuf:protobuf-java:3.21.9" />
+          <option value="org.springframework:spring-web:6.2.17" />
+          <option value="org.ini4j:ini4j:0.5.4" />
+          <option value="com.mysql:mysql-connector-j:8.0.33" />
+          <option value="com.google.protobuf:protobuf-java:3.21.9" />
+        </list>
+      </option>
+      <option name="ignoredReasons">
+        <list>
+          <option value="不可利用" />
+          <option value="不可利用" />
+          <option value="不可利用" />
+          <option value="不可利用" />
+          <option value="不可利用" />
+          <option value="不可利用" />
+          <option value="不可利用" />
+          <option value="不可利用" />
+          <option value="不可利用" />
+          <option value="不可利用" />
+          <option value="不可利用" />
+          <option value="不可利用" />
+          <option value="不可利用" />
+          <option value="不可利用" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

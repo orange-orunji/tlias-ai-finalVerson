@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<!-- 这里必须写你 Mapper 接口的全类名 -->
+<mapper namespace="org.example.tliasmapper.StudentMapper">
+    <insert id="add">
+        insert into student(name,no,gender,phone,
+                            id_card,is_college,address,
+                            degree,graduation_date,
+                            clazz_id,create_time,
+                            update_time)
+        values(#{name},#{no},#{gender},#{phone},
+               #{idCard},#{isCollege},#{address},
+               #{degree},#{graduationDate},
+               #{clazzId},#{createTime},
+               #{updateTime})
+    </insert>
+    <update id="update">
+        update student
+        <set>
+            <if test="name != null and name != ''">name = #{name},</if>
+            <if test="no != null and no != ''">no = #{no},</if>
+            <if test="gender != null">gender = #{gender},</if>
+            <if test="phone != null and phone != ''">phone = #{phone},</if>
+            <if test="idCard != null and idCard != ''">id_card = #{idCard},</if>
+            <if test="isCollege != null">is_college = #{isCollege},</if>
+            <if test="address != null and address != ''">address = #{address},</if>
+            <if test="degree != null">degree = #{degree},</if>
+            <if test="graduationDate != null ">graduation_date = #{graduationDate},</if>
+            <if test="clazzId != null">clazz_id = #{clazzId},</if>
+            <if test="violationCount != null and violationCount != ''">violation_count = #{violationCount},</if>
+            <if test="violationScore != null and violationScore != ''">violation_score = #{violationScore},</if>
+            <if test="updateTime != null">update_time = #{updateTime},</if>
+        </set>
+        where id = #{id}
+    </update>
+    <delete id="deleteById">
+        delete from student where id in
+              <foreach collection="ids" item="id" separator="," open="(" close=")">
+                  #{id}
+              </foreach>
+    </delete>
+    <select id="PageFind" resultType="org.example.tliaspojo.Student">
+            select s.id,s.name,s.no,
+                 s.degree,
+                s.phone,
+                s.phone,s.id_card idCard,
+                s.is_college isCollege,s.address,
+                s.graduation_date graduationDate,
+                s.clazz_id clazzId,
+                s.violation_count violationCount,
+                s.violation_score violationScore,
+                s.create_time createTime,
+                s.update_time updateTime,
+                c.name clazzName
+                from student s
+                left join clazz c on s.clazz_id = c.id
+            <where>
+                <if test="name != null and name != ''">
+                    and s.name like concat('%',#{name},'%')
+                </if>
+                <if test="degree != null and degree !=''">
+                    and s.degree = #{degree}
+                </if>
+                <if test="clazzId != null and clazzId != ''">
+                    and s.clazz_id = #{clazzId}
+                </if>
+            </where>
+    </select>
+    <select id="getById" resultType="org.example.tliaspojo.Student">
+            select s.id,s.name,s.no,
+                 s.degree,
+                s.phone,
+                s.gender,
+                s.phone,s.id_card idCard,
+                s.is_college isCollege,s.address,
+                s.graduation_date graduationDate,
+                s.clazz_id clazzId,
+                s.violation_count violationCount,
+                s.violation_score violationScore,
+                s.create_time createTime,
+                s.update_time updateTime,
+                c.name clazzName
+                from student s
+                left join clazz c on s.clazz_id = c.id
+            where s.id = #{id}
+    </select>
+    <select id="getStuDegree" resultType="org.example.tliaspojo.ReportResult">
+            select case s.degree when 1 then '初中'
+                when 2 then '高中'
+                    when 3 then '大专'
+                        when 4 then '本科'
+                            when 5 then '硕士'
+                                when 6 then '博士'
+                                    end name,ifnull(count(s.degree),0) value
+            from student s
+            group by s.degree
+    </select>
+    <select id="getStudentCount" resultType="java.util.Map">
+            select clazz.name name,ifnull(count(1),0) value from student left join clazz on student.clazz_id = clazz.id
+            group by name order by value
+    </select>
+</mapper>

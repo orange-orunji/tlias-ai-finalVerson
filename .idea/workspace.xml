@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c126fc41-0c11-4729-9b35-7fe9d127b0b4" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="AnnotationType" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+        <option name="userSettingsFile" value="D:\a_develop\apache-maven-3.9.4\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="MavenRunner">
+    <option name="jreName" value="ms-17" />
+    <option name="skipTests" value="true" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3ChXBPAnGQmdO8xz24Jn37tSucG" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Maven.tlias-ai-finalVerson [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.tlias-ai-finalVerson [deploy].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.tlias-ai-finalVerson [install].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.tlias-pojo [install].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.tlias-utils [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.tlias-utils [install].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.TliasAiFinalVersonApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.TliasControllerApplication (1).executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.TliasControllerApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.TliasServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/a_develop/web-ai-code/tlias-ai-finalVerson/tlias-mapper/src/main/resources/org/example/tliasmapper&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;项目&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.3264368&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql_aurora&quot;
+    ],
+    &quot;com.intellij.ide.scratch.LRUPopupBuilder$1/SQL 方言&quot;: [
+      &quot;MySQL&quot;,
+      &quot;Dynamo&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\a_develop\web-ai-code\tlias-ai-finalVerson\tlias-mapper\src\main\resources\org\example\tliasmapper" />
+      <recent name="D:\a_develop\web-ai-code\tlias-ai-finalVerson\tlias-pojo\src\main\java\org\example\tliaspojo" />
+      <recent name="D:\a_develop\web-ai-code\tlias-ai-finalVerson\tlias-mapper\src\main\resources" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\a_develop\web-ai-code\tlias-ai-finalVerson\tlias-mapper\src\main\resources\org\example\tliasmapper" />
+      <recent name="D:\a_develop\web-ai-code\tlias-ai-finalVerson\tlias-controller\src\main\java\org\example\tliascontroller" />
+    </key>
+    <key name="ExtractSuperBase.RECENT_KEYS">
+      <recent name="org.example.tliasutils.Configuration" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="org.example.tliaspojo" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="KtorApplicationConfigurationType" />
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+    <option name="hiddenConfigurations">
+      <map>
+        <entry key="SpringBootApplicationConfigurationType">
+          <value>
+            <set>
+              <option value="TliasAiFinalVersonApplication" />
+              <option value="TliasControllerApplication" />
+              <option value="TliasControllerApplication (1)" />
+              <option value="TliasMapperApplication" />
+              <option value="TliasPojoApplication" />
+              <option value="TliasServiceApplication" />
+            </set>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="shownConfigurations">
+      <map>
+        <entry key="SpringBootApplicationConfigurationType">
+          <value>
+            <set>
+              <option value="TliasUtilsApplication" />
+            </set>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="configurationStatuses">
+      <map>
+        <entry key="SpringBootApplicationConfigurationType">
+          <value>
+            <map>
+              <entry key="TliasAiFinalVersonApplication" value="FAILED" />
+              <entry key="TliasControllerApplication" value="STOPPED" />
+              <entry key="TliasControllerApplication (1)" value="STOPPED" />
+              <entry key="TliasServiceApplication" value="FAILED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="excludedNewTypes">
+      <set>
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.TliasControllerApplication (1)">
+    <configuration name="TliasAiFinalVersonApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="tlias-ai-finalVerson" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.TliasAiFinalVersonApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TliasControllerApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="tlias-controller" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.TliasControllerApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TliasControllerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="tlias-controller" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.tliascontroller.TliasControllerApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TliasMapperApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="tlias-mapper" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.tliasmapper.TliasMapperApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TliasPojoApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="tlias-pojo" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.tliaspojo.TliasPojoApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TliasServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="tlias-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.tliasservice.TliasServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TliasUtilsApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="tlias-utils" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.tliasutils.TliasUtilsApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.TliasControllerApplication (1)" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="c126fc41-0c11-4729-9b35-7fe9d127b0b4" name="更改" comment="" />
+      <created>1776838639674</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776838639674</updated>
+      <workItem from="1776838640867" duration="17321000" />
+      <workItem from="1776858041438" duration="3081000" />
+      <workItem from="1776861162590" duration="92000" />
+      <workItem from="1776908209297" duration="144000" />
+      <workItem from="1776908364297" duration="12456000" />
+      <workItem from="1776925390367" duration="6467000" />
+      <workItem from="1776932671968" duration="1201000" />
+      <workItem from="1776933888747" duration="566000" />
+      <workItem from="1776937608522" duration="5665000" />
+      <workItem from="1776944213046" duration="315000" />
+      <workItem from="1776949709049" duration="1794000" />
+      <workItem from="1776951518770" duration="863000" />
+      <workItem from="1776994498794" duration="30000" />
+      <workItem from="1776995161420" duration="11884000" />
+      <workItem from="1777011400806" duration="21246000" />
+      <workItem from="1777035122838" duration="5000" />
+      <workItem from="1777086039094" duration="698000" />
+      <workItem from="1777087239908" duration="3552000" />
+      <workItem from="1777091501016" duration="4349000" />
+      <workItem from="1777109635369" duration="15000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tlias-service/src/main/java/org/example/tliasservice/Impl/ClazzServiceImpl.java</url>
+          <line>58</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/tlias-mapper/src/main/resources/org/example/tliasmapper/EmpMapper.xml" value="611784d4-7e2f-4dd5-8f68-ffb81eec079b" />
+    <file url="file://$PROJECT_DIR$/tlias-mapper/src/main/resources/org/example/tliasmapper/ExprMapper.xml" value="611784d4-7e2f-4dd5-8f68-ffb81eec079b" />
+  </component>
+</project>
